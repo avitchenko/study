@@ -19,6 +19,10 @@ dependencies {
     testImplementation("org.assertj:assertj-core:3.27.7")
     implementation("io.rest-assured:rest-assured:5.5.6")
     implementation("io.rest-assured:json-path:5.5.6")
+    implementation("org.seleniumhq.selenium:selenium-java:4.25.0")
+    implementation("com.codeborne:selenide:7.5.1")
+    testImplementation("org.junit.jupiter:junit-jupiter-api:5.11.3")
+    testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.11.3")
 }
 
 // === Обычная задача test: все тесты + печать "Test run is over" после ===
